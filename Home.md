@@ -1,0 +1,1 @@
+this is my AI slop fork of the tangara-fw repo. there are some QoL improvements i'd like to make for my usage
